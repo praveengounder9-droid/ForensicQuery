@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: FR-002
+Document Type: Forensic Report
+Title: Digital media integrity check for EV-001
+Document Date: 2026-10-16
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Evidence ID: EV-001. Source: shopfront CCTV export.
+A hash value was recorded at intake and again after a working copy was created.
+The values are reported as matching in this fictional record.
+This supports file integrity between those recorded steps; it does not establish camera accuracy or the identity of a person shown.
+Related records: PR-003, CCTV-002.
+
+END OF DOCUMENT

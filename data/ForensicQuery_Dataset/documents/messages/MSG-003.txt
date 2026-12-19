@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: MSG-003
+Document Type: Message
+Title: Synthetic message transcript between Alex and Michael
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Conversation ID: CHAT-03.
+9:40 PM — Michael account (P003): "Did you get my call?"
+9:43 PM — Alex account (P001): "Yes, signal was poor."
+The messages appear after the 9:32 PM call record. Account attribution does not prove the physical identity of the sender.
+Related records: CDR-001, CDR-003, INT-002.
+
+END OF DOCUMENT

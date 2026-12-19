@@ -1,0 +1,14 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: MOB-003
+Document Type: Mobile Record
+Title: Device association and limitations note
+Document Date: 2026-10-15
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+DEV-01 is listed as registered to account P001 in the fictional subscriber inventory.
+Registration does not prove exclusive possession or use at a particular time.
+No device extraction or application-level GPS history is included in this case package.
+Related records: MOB-001, MOB-002, CDR-001.
+
+END OF DOCUMENT

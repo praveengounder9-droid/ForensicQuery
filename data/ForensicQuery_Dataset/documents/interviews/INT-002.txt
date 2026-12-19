@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: INT-002
+Document Type: Interview
+Title: Interview summary: Michael Grant
+Document Date: 2026-10-17
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Interviewee: P003.
+Michael confirmed that the registered account DEV-03 received a call from DEV-01 at 9:32 PM and that he spoke briefly with someone.
+He could not independently confirm whether the caller was Alex.
+Michael said they had discussed meeting later, but did not specify a location.
+Related records: CDR-001, CDR-003, MSG-003.
+
+END OF DOCUMENT

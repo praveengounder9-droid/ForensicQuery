@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: CCTV-001
+Document Type: Cctv Log
+Title: Riverside Market entrance camera log
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Camera ID: CAM-01. Location: Riverside Market entrance.
+At 8:42 PM, a person wearing a light-coloured top entered the camera frame.
+At 8:47 PM, the person exited toward the east walkway.
+Image quality is insufficient for reliable facial identification.
+Video reference: VID-001. Related records: PR-001, PR-003.
+
+END OF DOCUMENT

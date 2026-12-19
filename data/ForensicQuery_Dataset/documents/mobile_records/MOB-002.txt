@@ -1,0 +1,16 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: MOB-002
+Document Type: Mobile Record
+Title: Synthetic network event extract for DEV-01
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Device ID: DEV-01. Associated account/person: P001.
+Event timestamp: 9:58 PM local time.
+Approximate network area: North Bridge sector.
+Precision: broad cell-sector estimate; not GPS data.
+Source: synthetic network extract NET-002.
+Related records: MOB-001, CCTV-004, WS-005.
+
+END OF DOCUMENT

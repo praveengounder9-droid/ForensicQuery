@@ -1,0 +1,16 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: PR-005
+Document Type: Police Report
+Title: Follow-up and limitations report
+Document Date: 2026-10-18
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+No single record in the current file establishes Alex's precise physical whereabouts at 9:30 PM.
+The mobile record is an approximate network-area association, not GPS proof.
+CCTV identification is provisional.
+The case file contains conflicting accounts and gaps in camera coverage.
+Further corroboration is required before drawing conclusions.
+Related records: MOB-001, CCTV-003, WS-004, FR-003.
+
+END OF DOCUMENT

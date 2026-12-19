@@ -1,0 +1,14 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: FR-003
+Document Type: Forensic Report
+Title: Review of timestamp limitations
+Document Date: 2026-10-18
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+The camera maintenance note for CAM-03 indicates its clock may be approximately 4 minutes fast.
+The network event and call record timestamps are provided in local time, but no independent clock synchronization certificate is included.
+Comparisons should therefore preserve uncertainty and avoid false precision.
+Related records: CCTV-003, MOB-001, CDR-001, PR-005.
+
+END OF DOCUMENT

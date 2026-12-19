@@ -1,0 +1,5 @@
+﻿record_id,camera_id,timestamp,location_id,observation,identity,clock_note,source_document
+CCTV-001,CAM-01,2026-10-13 20:42,L001,person in light-coloured top enters frame,unconfirmed,no known issue,CCTV-001
+CCTV-002,CAM-02,2026-10-13 21:28,L002,dark-jacketed individual; blue hatchback passes at 21:31,unconfirmed,registration unreadable,CCTV-002
+CCTV-003,CAM-03,2026-10-13 21:36,L003,person with similar build to Alex,unconfirmed,camera may be 4 minutes fast,CCTV-003
+CCTV-004,CAM-04,2026-10-13 22:08,L004,passenger-like figure walks toward bus stop,unconfirmed,no known issue,CCTV-004

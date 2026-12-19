@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: MSG-002
+Document Type: Message
+Title: Synthetic message transcript recovered from fictional export
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Conversation ID: CHAT-02.
+8:49 PM — Alex account (P001): "Running late. Near the market."
+9:04 PM — Michael account (P003): "Message me when you can."
+The transcript is synthetic and account attribution is based on the fictional export metadata.
+Related records: PR-003, CCTV-001, INT-002.
+
+END OF DOCUMENT

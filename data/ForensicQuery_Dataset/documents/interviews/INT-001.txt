@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: INT-001
+Document Type: Interview
+Title: Interview summary: Jordan Reed
+Document Date: 2026-10-16
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Interviewee: P005.
+Jordan repeated that Alex was at the apartment around 9:30 PM, describing a video call.
+Jordan could not recall the exact time and agreed to provide the call application history later.
+No independent verification is attached.
+Related records: WS-004, PR-005.
+
+END OF DOCUMENT

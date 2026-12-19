@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: MSG-001
+Document Type: Message
+Title: Synthetic message transcript between Sarah and Alex
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Conversation ID: CHAT-01.
+8:02 PM — Sarah (P004): "Are you still going near Riverside?"
+8:06 PM — Alex account (P001): "Maybe after work. I'll let you know."
+The export contains account labels but does not independently establish who typed each message.
+Related records: PR-001, WS-001, CDR-002.
+
+END OF DOCUMENT

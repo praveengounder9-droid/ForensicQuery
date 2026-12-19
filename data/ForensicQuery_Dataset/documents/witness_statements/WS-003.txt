@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: WS-003
+Document Type: Witness Statement
+Title: Statement of Maya Patel
+Document Date: 2026-10-15
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Witness ID: P003.
+Maya said she saw someone she believed was Alex near the Green Street bus shelter at approximately 9:25 PM.
+The street lighting was poor and she viewed the person from across the road.
+She is not certain of the identification.
+Related records: PR-004, CCTV-003.
+
+END OF DOCUMENT

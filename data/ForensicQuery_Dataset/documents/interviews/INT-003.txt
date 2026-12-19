@@ -1,0 +1,14 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: INT-003
+Document Type: Interview
+Title: Interview summary: David Chen
+Document Date: 2026-10-17
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Interviewee: P002.
+David confirmed his earlier observation but emphasized that the time was estimated and the person's face was not clear.
+He cannot identify the blue hatchback or its driver.
+Related records: WS-002, WS-006, CCTV-002.
+
+END OF DOCUMENT

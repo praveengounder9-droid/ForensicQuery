@@ -1,0 +1,4 @@
+﻿device_id,associated_person_id,device_type,association_basis,caveat
+DEV-01,P001,mobile account/device,synthetic subscriber inventory,Registration does not prove possession or use.
+DEV-03,P003,mobile account/device,synthetic subscriber inventory,Registration does not prove possession or use.
+DEV-04,P004,mobile account/device,synthetic subscriber inventory,Registration does not prove possession or use.

@@ -1,0 +1,9 @@
+﻿question_id,category,question,expected_answer,supporting_document_ids,expected_abstention
+Q002,direct_retrieval,When was Sarah's last reported phone contact with Alex?,Approximately 8:10 PM on 2026-10-13,WS-001;PR-001,False
+Q032,insufficient_evidence,Can the CCTV footage conclusively identify Alex?,No. The identity is unconfirmed or provisional,CCTV-001;CCTV-002;CCTV-003,True
+Q024,time_correlation,What communication records exist between 8:49 PM and 9:43 PM?,"MSG-002, CDR-001 and MSG-003",MSG-002;CDR-001;MSG-003,False
+Q013,cross_document,What records relate to North Bridge?,"MOB-002, CCTV-004 and WS-005",MOB-002;CCTV-004;WS-005,False
+Q006,direct_retrieval,What was the duration of CALL-001?,126 seconds,CDR-001,False
+Q028,contradiction,Does CCTV-003's timestamp align perfectly with other clocks?,No. CAM-03 may be approximately four minutes fast,CCTV-003;FR-003,False
+Q020,cross_document,Which documents describe the evidence register or integrity of EV-001?,PR-003 and FR-002,PR-003;FR-002,False
+Q036,insufficient_evidence,Did the laboratory find Alex's DNA on EV-003?,No DNA comparison result is included,FR-001,True

@@ -1,0 +1,14 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: WS-005
+Document Type: Witness Statement
+Title: Statement of bus attendant Priya Nair
+Document Date: 2026-10-16
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Witness ID: P006.
+Priya recalled a passenger matching Alex's general description boarding a bus near North Bridge around 10:05 PM.
+She cannot identify the passenger with certainty and did not check a ticket name.
+Related records: CCTV-004, PR-005.
+
+END OF DOCUMENT

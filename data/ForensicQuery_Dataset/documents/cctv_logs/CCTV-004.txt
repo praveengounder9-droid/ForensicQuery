@@ -1,0 +1,14 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: CCTV-004
+Document Type: Cctv Log
+Title: North Bridge approach camera log
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Camera ID: CAM-04. Location: North Bridge approach.
+At 10:08 PM, a passenger-like figure walks toward the bus stop.
+The camera view does not show a clear face or identifying clothing.
+Video reference: VID-004. Related records: WS-005.
+
+END OF DOCUMENT

@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: PR-004
+Document Type: Police Report
+Title: Timeline review memo
+Document Date: 2026-10-16
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+The current working timeline includes a reported sighting near Green Street at 9:25 PM, a network event associated with device DEV-01 at 9:30 PM, and a call record at 9:32 PM.
+These records originate from different sources and have not been independently synchronized.
+A witness separately placed Alex at home at approximately 9:30 PM.
+Investigators should preserve the differences rather than assume one source is correct.
+Related records: WS-003, MOB-001, CDR-001, CCTV-003.
+
+END OF DOCUMENT

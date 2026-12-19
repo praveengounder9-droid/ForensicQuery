@@ -1,0 +1,14 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: PR-002
+Document Type: Police Report
+Title: Scene and area canvass summary
+Document Date: 2026-10-14
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Officers canvassed Green Street and Riverside Market.
+A shopkeeper mentioned a blue hatchback near Green Street during the evening of 2026-10-13, but did not provide a registration number.
+The observation is unverified and should not be treated as a vehicle identification.
+Related records: WS-002, CCTV-002, VEH-001.
+
+END OF DOCUMENT

@@ -1,0 +1,17 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: CDR-001
+Document Type: Call Record
+Title: Synthetic call detail record
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Record ID: CALL-001.
+Calling account: P001 / DEV-01.
+Receiving account: P003 / DEV-03.
+Start time: 9:32 PM local time.
+Duration: 126 seconds.
+The record establishes a connection between registered accounts, not the identity of the person speaking or their precise location.
+Related records: MOB-001, MSG-003.
+
+END OF DOCUMENT

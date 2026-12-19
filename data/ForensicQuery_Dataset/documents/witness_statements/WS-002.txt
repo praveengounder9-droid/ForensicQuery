@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: WS-002
+Document Type: Witness Statement
+Title: Statement of shopkeeper David Chen
+Document Date: 2026-10-14
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Witness ID: P002.
+David recalled seeing a person wearing a dark jacket near Green Street at about 9:25 PM on 2026-10-13.
+He could not confidently identify the person as Alex.
+He also recalled a blue hatchback, but could not read its registration.
+Related records: PR-002, CCTV-002.
+
+END OF DOCUMENT

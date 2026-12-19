@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & environment variables — NEVER commit API keys
+.env
+.env.*
+*.env
+.streamlit/secrets.toml
+.streamlit/secrets.toml*
+**/.streamlit/secrets.toml
+**/.streamlit/secrets.toml*
+secrets.toml
+secrets.toml.txt
+*.secrets.toml
+
+# Local user uploads, archives, and generated vector index artifacts (rebuilt on startup)
+data/uploads/*
+!data/uploads/.gitkeep
+vector_store/*
+!vector_store/.gitkeep
+*.zip
+*.log
+*.tmp
+*.bak
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

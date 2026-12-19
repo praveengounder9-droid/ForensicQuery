@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: FR-001
+Document Type: Forensic Report
+Title: Preliminary examination of EV-003
+Document Date: 2026-10-16
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Evidence ID: EV-003.
+A sealed swab package was received for preliminary examination.
+The synthetic exercise record notes that the package seal was intact at receipt.
+No biological comparison result is included in this report.
+Related records: PR-003.
+
+END OF DOCUMENT

@@ -1,0 +1,4 @@
+﻿record_id,caller_device,receiver_device,timestamp,duration_seconds,status,source_document,caveat
+CALL-001,DEV-01,DEV-03,2026-10-13 21:32,126,connected,CDR-001,does not identify speaker or exact location
+CALL-002,DEV-04,DEV-01,2026-10-13 20:55,0,unanswered,CDR-002,no conversation occurred
+CALL-003,DEV-03,DEV-01,2026-10-13 22:14,42,connected,CDR-003,no call audio included

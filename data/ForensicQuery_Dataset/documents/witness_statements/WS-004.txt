@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: WS-004
+Document Type: Witness Statement
+Title: Statement of Jordan Reed
+Document Date: 2026-10-15
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Witness ID: P005.
+Jordan stated that Alex was at Alex's apartment at approximately 9:30 PM on 2026-10-13.
+Jordan said this was based on a video call, but the call history has not yet been supplied.
+This account conflicts with other approximate observations and requires verification.
+Related records: PR-004, PR-005.
+
+END OF DOCUMENT

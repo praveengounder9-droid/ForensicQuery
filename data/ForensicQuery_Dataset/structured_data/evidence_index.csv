@@ -1,0 +1,4 @@
+﻿evidence_id,document_id,evidence_type,collection_status,notes
+EV-001,CCTV-001,CCTV export,registered,See PR-003 and FR-002
+EV-002,MSG-002,message transcript,registered,Synthetic transcript
+EV-003,FR-001,sealed swab package,received,No comparison result supplied

@@ -1,0 +1,17 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: PR-001
+Document Type: Police Report
+Title: Initial missing-person report
+Document Date: 2026-10-14
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Reporting person: Sarah Lee (P004).
+Missing person: Alex Morgan (P001), age 29.
+Last confirmed contact reported by Sarah: 2026-10-13 at approximately 8:10 PM.
+Sarah stated that Alex planned to meet a colleague near Riverside Market.
+The reporting officer recorded Green Street, Riverside Market and North Bridge as locations requiring follow-up.
+No conclusion about wrongdoing is made in this report.
+Related records: WS-001, MSG-001, CCTV-001.
+
+END OF DOCUMENT

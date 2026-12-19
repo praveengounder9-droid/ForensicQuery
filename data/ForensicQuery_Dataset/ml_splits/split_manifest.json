@@ -1,0 +1,41 @@
+{
+  "dataset": "ForensicQuery Synthetic Case FQ-2026-001",
+  "seed": 20261219,
+  "split_strategy": "stratified by question category; approximately 70/15/15",
+  "counts": {
+    "train": 27,
+    "validation": 8,
+    "test": 5
+  },
+  "category_counts": {
+    "train": {
+      "contradiction": 3,
+      "cross_document": 7,
+      "direct_retrieval": 7,
+      "insufficient_evidence": 7,
+      "time_correlation": 3
+    },
+    "validation": {
+      "contradiction": 1,
+      "cross_document": 2,
+      "direct_retrieval": 2,
+      "insufficient_evidence": 2,
+      "time_correlation": 1
+    },
+    "test": {
+      "contradiction": 1,
+      "cross_document": 1,
+      "direct_retrieval": 1,
+      "insufficient_evidence": 1,
+      "time_correlation": 1
+    }
+  },
+  "important_methodology": [
+    "Keep the full documents/ corpus available to the RAG retriever for all three phases.",
+    "Do not train or tune using test questions or test expected answers.",
+    "Use train questions for optional supervised prompt/model development.",
+    "Use validation questions for retrieval settings, chunk sizes, prompts and abstention thresholds.",
+    "Use test questions once for final held-out evaluation.",
+    "This split is for question-answer examples, not a split of the underlying case documents."
+  ]
+}

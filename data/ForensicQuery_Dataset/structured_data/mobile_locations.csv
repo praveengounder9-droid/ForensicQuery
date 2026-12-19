@@ -1,0 +1,3 @@
+﻿record_id,device_id,timestamp,approximate_area,precision,source_document,caveat
+NET-001,DEV-01,2026-10-13 21:30,Green Street sector,broad cell-sector estimate,MOB-001,not GPS; does not prove who carried device
+NET-002,DEV-01,2026-10-13 21:58,North Bridge sector,broad cell-sector estimate,MOB-002,not GPS; does not prove who carried device

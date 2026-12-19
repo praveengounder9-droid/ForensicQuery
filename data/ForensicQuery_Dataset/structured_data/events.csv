@@ -1,0 +1,9 @@
+﻿event_id,event_type,timestamp,location_id,person_id,source_document,certainty
+EVT-001,last reported contact,2026-10-13 20:10,,P001,WS-001,reported by Sarah
+EVT-002,market camera observation,2026-10-13 20:42,L001,,CCTV-001,person unidentified
+EVT-003,witness estimated sighting,2026-10-13 21:25,L002,P001,WS-003,witness not certain
+EVT-004,mobile network event,2026-10-13 21:30,L002,P001,MOB-001,device/account association only
+EVT-005,call connection,2026-10-13 21:32,,P001,CDR-001,registered accounts connected
+EVT-006,camera observation,2026-10-13 21:36,L003,,CCTV-003,identity unconfirmed; clock may be fast
+EVT-007,network sector event,2026-10-13 21:58,L004,P001,MOB-002,device/account association only
+EVT-008,possible bus passenger sighting,2026-10-13 22:05,L004,P001,WS-005,witness cannot identify passenger

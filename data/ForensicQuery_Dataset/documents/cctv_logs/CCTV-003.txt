@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: CCTV-003
+Document Type: Cctv Log
+Title: Green Street bus shelter camera log
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Camera ID: CAM-03. Location: Green Street bus shelter.
+At 9:36 PM, a person with a similar build to Alex is visible near the shelter.
+The camera clock may be approximately 4 minutes fast according to the maintenance note.
+Identity is unconfirmed.
+Video reference: VID-003. Related records: WS-003, PR-004.
+
+END OF DOCUMENT

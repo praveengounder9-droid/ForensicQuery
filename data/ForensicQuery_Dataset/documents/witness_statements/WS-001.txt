@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: WS-001
+Document Type: Witness Statement
+Title: Statement of Sarah Lee
+Document Date: 2026-10-14
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Witness ID: P004. Relationship: reporting person.
+Sarah said Alex told her on 2026-10-13 that Alex might visit Riverside Market after work.
+She last spoke with Alex by phone at about 8:10 PM.
+Sarah did not personally see Alex at Riverside Market.
+Related records: PR-001, MSG-001.
+
+END OF DOCUMENT

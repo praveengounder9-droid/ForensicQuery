@@ -1,0 +1,63 @@
+[
+  {
+    "question_id": "Q030",
+    "category": "contradiction",
+    "question": "Does the mobile record prove Alex was physically at Green Street?",
+    "expected_answer": "No. It is an approximate network-sector record for a registered device/account",
+    "supporting_document_ids": [
+      "MOB-001",
+      "MOB-003",
+      "PR-005"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "question_id": "Q021",
+    "category": "time_correlation",
+    "question": "What records cluster around 9:25–9:36 PM?",
+    "expected_answer": "WS-002, WS-003, CCTV-002, MOB-001, CDR-001 and CCTV-003, with timing caveats",
+    "supporting_document_ids": [
+      "WS-002",
+      "WS-003",
+      "CCTV-002",
+      "MOB-001",
+      "CDR-001",
+      "CCTV-003"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "question_id": "Q009",
+    "category": "direct_retrieval",
+    "question": "Who gave the account that Alex was at the apartment around 9:30 PM?",
+    "expected_answer": "Jordan Reed",
+    "supporting_document_ids": [
+      "WS-004",
+      "INT-001"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "question_id": "Q019",
+    "category": "cross_document",
+    "question": "Which records refer to Jordan's claim about a video call?",
+    "expected_answer": "WS-004 and INT-001",
+    "supporting_document_ids": [
+      "WS-004",
+      "INT-001"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "question_id": "Q035",
+    "category": "insufficient_evidence",
+    "question": "Was the blue hatchback driven by Michael?",
+    "expected_answer": "The documents do not identify the driver or registration",
+    "supporting_document_ids": [
+      "PR-002",
+      "WS-002",
+      "CCTV-002"
+    ],
+    "expected_abstention": true
+  }
+]

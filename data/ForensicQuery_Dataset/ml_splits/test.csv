@@ -1,0 +1,6 @@
+﻿question_id,category,question,expected_answer,supporting_document_ids,expected_abstention
+Q030,contradiction,Does the mobile record prove Alex was physically at Green Street?,No. It is an approximate network-sector record for a registered device/account,MOB-001;MOB-003;PR-005,False
+Q021,time_correlation,What records cluster around 9:25–9:36 PM?,"WS-002, WS-003, CCTV-002, MOB-001, CDR-001 and CCTV-003, with timing caveats",WS-002;WS-003;CCTV-002;MOB-001;CDR-001;CCTV-003,False
+Q009,direct_retrieval,Who gave the account that Alex was at the apartment around 9:30 PM?,Jordan Reed,WS-004;INT-001,False
+Q019,cross_document,Which records refer to Jordan's claim about a video call?,WS-004 and INT-001,WS-004;INT-001,False
+Q035,insufficient_evidence,Was the blue hatchback driven by Michael?,The documents do not identify the driver or registration,PR-002;WS-002;CCTV-002,True

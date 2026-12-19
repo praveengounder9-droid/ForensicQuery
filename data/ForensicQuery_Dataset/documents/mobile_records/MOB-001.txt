@@ -1,0 +1,16 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: MOB-001
+Document Type: Mobile Record
+Title: Synthetic network event extract for DEV-01
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Device ID: DEV-01. Associated account/person: P001 (Alex Morgan), association supplied for this fictional exercise.
+Event timestamp: 9:30 PM local time.
+Approximate network area: Green Street sector.
+Precision: broad cell-sector estimate; it does not establish an exact location or who physically carried the device.
+Source: synthetic network extract NET-001.
+Related records: PR-004, CDR-001, MOB-002.
+
+END OF DOCUMENT

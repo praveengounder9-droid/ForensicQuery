@@ -1,0 +1,15 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: CCTV-002
+Document Type: Cctv Log
+Title: Green Street shopfront camera log
+Document Date: 2026-10-13
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Camera ID: CAM-02. Location: Green Street shopfront.
+At 9:28 PM, a dark-jacketed individual appears near the curb.
+A blue hatchback passes at 9:31 PM; the registration is unreadable.
+The individual cannot be reliably identified from this footage.
+Video reference: VID-002. Related records: WS-002, PR-002.
+
+END OF DOCUMENT

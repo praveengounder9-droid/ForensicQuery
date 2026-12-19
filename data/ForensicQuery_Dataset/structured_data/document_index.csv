@@ -1,0 +1,31 @@
+﻿document_id,document_type,title,date,relative_path
+PR-001,police_report,Initial missing-person report,2026-10-14,documents/police_reports/PR-001.txt
+PR-002,police_report,Scene and area canvass summary,2026-10-14,documents/police_reports/PR-002.txt
+PR-003,police_report,Evidence register update,2026-10-15,documents/police_reports/PR-003.txt
+PR-004,police_report,Timeline review memo,2026-10-16,documents/police_reports/PR-004.txt
+PR-005,police_report,Follow-up and limitations report,2026-10-18,documents/police_reports/PR-005.txt
+WS-001,witness_statement,Statement of Sarah Lee,2026-10-14,documents/witness_statements/WS-001.txt
+WS-002,witness_statement,Statement of shopkeeper David Chen,2026-10-14,documents/witness_statements/WS-002.txt
+WS-003,witness_statement,Statement of Maya Patel,2026-10-15,documents/witness_statements/WS-003.txt
+WS-004,witness_statement,Statement of Jordan Reed,2026-10-15,documents/witness_statements/WS-004.txt
+WS-005,witness_statement,Statement of bus attendant Priya Nair,2026-10-16,documents/witness_statements/WS-005.txt
+WS-006,witness_statement,Supplementary statement of David Chen,2026-10-17,documents/witness_statements/WS-006.txt
+CCTV-001,cctv_log,Riverside Market entrance camera log,2026-10-13,documents/cctv_logs/CCTV-001.txt
+CCTV-002,cctv_log,Green Street shopfront camera log,2026-10-13,documents/cctv_logs/CCTV-002.txt
+CCTV-003,cctv_log,Green Street bus shelter camera log,2026-10-13,documents/cctv_logs/CCTV-003.txt
+CCTV-004,cctv_log,North Bridge approach camera log,2026-10-13,documents/cctv_logs/CCTV-004.txt
+MOB-001,mobile_record,Synthetic network event extract for DEV-01,2026-10-13,documents/mobile_records/MOB-001.txt
+MOB-002,mobile_record,Synthetic network event extract for DEV-01,2026-10-13,documents/mobile_records/MOB-002.txt
+MOB-003,mobile_record,Device association and limitations note,2026-10-15,documents/mobile_records/MOB-003.txt
+CDR-001,call_record,Synthetic call detail record,2026-10-13,documents/call_records/CDR-001.txt
+CDR-002,call_record,Synthetic missed-call record,2026-10-13,documents/call_records/CDR-002.txt
+CDR-003,call_record,Synthetic call detail record,2026-10-13,documents/call_records/CDR-003.txt
+INT-001,interview,Interview summary: Jordan Reed,2026-10-16,documents/interviews/INT-001.txt
+INT-002,interview,Interview summary: Michael Grant,2026-10-17,documents/interviews/INT-002.txt
+INT-003,interview,Interview summary: David Chen,2026-10-17,documents/interviews/INT-003.txt
+MSG-001,message,Synthetic message transcript between Sarah and Alex,2026-10-13,documents/messages/MSG-001.txt
+MSG-002,message,Synthetic message transcript recovered from fictional export,2026-10-13,documents/messages/MSG-002.txt
+MSG-003,message,Synthetic message transcript between Alex and Michael,2026-10-13,documents/messages/MSG-003.txt
+FR-001,forensic_report,Preliminary examination of EV-003,2026-10-16,documents/forensic_reports/FR-001.txt
+FR-002,forensic_report,Digital media integrity check for EV-001,2026-10-16,documents/forensic_reports/FR-002.txt
+FR-003,forensic_report,Review of timestamp limitations,2026-10-18,documents/forensic_reports/FR-003.txt

@@ -1,0 +1,28 @@
+﻿question_id,category,question,expected_answer,supporting_document_ids,expected_abstention
+Q034,insufficient_evidence,What is the exact GPS coordinate of DEV-01 at 9:30 PM?,Not available; only a broad cell-sector estimate is provided,MOB-001;MOB-003,True
+Q011,cross_document,Which records mention Green Street?,"Police canvass/timeline, David and Maya statements, CCTV-002/003 and MOB-001",PR-002;PR-004;WS-002;WS-003;CCTV-002;CCTV-003;MOB-001,False
+Q010,direct_retrieval,What limitation is stated for the mobile location record?,"It is a broad cell-sector estimate, not GPS, and does not prove who carried the device",MOB-001;MOB-003,False
+Q023,time_correlation,What later records place a device or possible passenger near North Bridge?,DEV-01 network event at 9:58 PM and possible passenger sighting around 10:05–10:08 PM,MOB-002;WS-005;CCTV-004,False
+Q016,cross_document,Which documents explain the limitations of the CCTV identification?,"WS-002, WS-003, CCTV-002, CCTV-003 and FR-003",WS-002;WS-003;CCTV-002;CCTV-003;FR-003,False
+Q039,insufficient_evidence,Was the person in CCTV-003 definitely Alex?,No; the identity is unconfirmed,CCTV-003;WS-003,True
+Q015,cross_document,What evidence refers to Alex's possible visit to Riverside Market?,"PR-001, WS-001, MSG-001 and CCTV-001",PR-001;WS-001;MSG-001;CCTV-001,False
+Q003,direct_retrieval,Which location did Alex possibly plan to visit after work?,Riverside Market,WS-001;MSG-001,False
+Q012,cross_document,Which records connect DEV-01 and DEV-03?,"CALL-001, CALL-003, message transcript MSG-003 and Michael's interview",CDR-001;CDR-003;MSG-003;INT-002,False
+Q027,contradiction,Is David's 9:25 PM time estimate precise?,No. He based it on shop closing routine and later said it could be off by 10–15 minutes,WS-002;WS-006;INT-003,False
+Q033,insufficient_evidence,What was said during the 9:32 PM call?,The call content is unavailable; only metadata is supplied,CDR-001;INT-002,True
+Q031,insufficient_evidence,Can the documents establish who committed a crime?,No. The case file does not establish that a crime was committed by a named person,PR-005;FR-003,True
+Q026,contradiction,Which accounts differ about Alex's whereabouts around 9:30 PM?,"Jordan says Alex was at the apartment; other approximate witness, CCTV and network records refer to Green Street, but none conclusively identifies Alex",WS-003;WS-004;CCTV-002;CCTV-003;MOB-001;INT-001,False
+Q025,time_correlation,Build a cautious sequence from 9:25 PM to 9:40 PM.,"Estimated sighting, CCTV observations, approximate device sector event, call, and later message; clocks and identities are uncertain",WS-002;WS-003;CCTV-002;MOB-001;CDR-001;CCTV-003;MSG-003,False
+Q014,cross_document,Which records discuss the blue hatchback?,"PR-002, WS-002 and CCTV-002",PR-002;WS-002;CCTV-002,False
+Q008,direct_retrieval,What is the approximate network area for DEV-01 at 9:30 PM?,Green Street sector,MOB-001,False
+Q038,insufficient_evidence,Who physically carried DEV-01 at 9:30 PM?,The records do not establish who carried the device,MOB-001;MOB-003;CDR-001,True
+Q005,direct_retrieval,What time was the call between DEV-01 and DEV-03?,9:32 PM on 2026-10-13,CDR-001,False
+Q018,cross_document,Which documents mention the camera clock issue?,CCTV-003 and FR-003,CCTV-003;FR-003,False
+Q037,insufficient_evidence,Can Jordan's claimed video call be independently verified from this dataset?,No; the call application history was not supplied,WS-004;INT-001,True
+Q022,time_correlation,What happened shortly after the 9:30 PM network event?,A call between DEV-01 and DEV-03 was recorded at 9:32 PM,MOB-001;CDR-001,False
+Q029,contradiction,Does the blue hatchback observation establish a vehicle identity?,No. The registration is unreadable and the witness could not identify it,PR-002;WS-002;CCTV-002;INT-003,False
+Q040,insufficient_evidence,Can the exact time of the Green Street sighting be established?,No; witness time is estimated and camera timestamps have stated limitations,WS-002;WS-006;CCTV-003;FR-003,True
+Q007,direct_retrieval,Which camera recorded the Green Street shopfront?,CAM-02,CCTV-002,False
+Q004,direct_retrieval,What did David say he saw near Green Street?,"A dark-jacketed person and a blue hatchback, neither reliably identified",WS-002;PR-002,False
+Q001,direct_retrieval,Who reported Alex missing?,Sarah Lee,WS-001;PR-001,False
+Q017,cross_document,Which records mention the 9:32 PM call?,"CDR-001, INT-002 and related MSG-003",CDR-001;INT-002;MSG-003,False

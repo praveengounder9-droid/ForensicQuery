@@ -1,0 +1,14 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: WS-006
+Document Type: Witness Statement
+Title: Supplementary statement of David Chen
+Document Date: 2026-10-17
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+David clarified that his estimate of 9:25 PM was based on the shop closing routine, not a clock reading.
+He confirms that the time could be off by 10 to 15 minutes.
+He did not see the person's face clearly.
+Related records: WS-002, CCTV-002.
+
+END OF DOCUMENT

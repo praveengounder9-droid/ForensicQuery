@@ -1,0 +1,65 @@
+[
+  {
+    "source": "P001",
+    "relation": "associated_with_device",
+    "target": "DEV-01",
+    "source_document": "MOB-003",
+    "confidence": "registered association; not proof of possession"
+  },
+  {
+    "source": "DEV-01",
+    "relation": "network_area_at_21:30",
+    "target": "Green Street sector",
+    "source_document": "MOB-001",
+    "confidence": "approximate"
+  },
+  {
+    "source": "DEV-01",
+    "relation": "called",
+    "target": "DEV-03",
+    "source_document": "CDR-001",
+    "confidence": "registered accounts connected"
+  },
+  {
+    "source": "P003",
+    "relation": "associated_with_device",
+    "target": "DEV-03",
+    "source_document": "devices.csv",
+    "confidence": "synthetic subscriber inventory"
+  },
+  {
+    "source": "P002",
+    "relation": "reported_observation_near",
+    "target": "Green Street",
+    "source_document": "WS-002",
+    "confidence": "uncertain identification and estimated time"
+  },
+  {
+    "source": "P003",
+    "relation": "reported_observation_near",
+    "target": "Green Street bus shelter",
+    "source_document": "WS-003",
+    "confidence": "witness not certain"
+  },
+  {
+    "source": "P005",
+    "relation": "reported_presence_of",
+    "target": "P001 at apartment around 21:30",
+    "source_document": "WS-004",
+    "confidence": "unverified account"
+  },
+  {
+    "source": "CAM-03",
+    "relation": "clock_may_be_fast_by",
+    "target": "approximately 4 minutes",
+    "source_document": "CCTV-003",
+    "confidence": "maintenance note"
+  },
+  {
+    "source": "blue hatchback",
+    "relation": "observed_near",
+    "target": "Green Street",
+    "source_document": "CCTV-002",
+    "confidence": "registration unreadable; driver unknown"
+  }
+]

@@ -1,0 +1,14 @@
+FORENSICQUERY FICTIONAL CASE DOCUMENT
+Case ID: FQ-2026-001
+Document ID: PR-003
+Document Type: Police Report
+Title: Evidence register update
+Document Date: 2026-10-15
+Classification: SYNTHETIC TRAINING DATA — NOT A REAL CASE
+
+Evidence items registered: EV-001 (shopfront CCTV export), EV-002 (printed message transcript), EV-003 (laboratory swab package).
+The chain-of-custody form for EV-001 records receipt at 10:20 AM on 2026-10-14.
+The register does not establish the meaning or significance of any item.
+Related records: CCTV-001, MSG-002, FR-001.
+
+END OF DOCUMENT
